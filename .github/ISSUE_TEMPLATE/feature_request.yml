@@ -1,0 +1,31 @@
+name: Suggest a feature
+description: Tell us what a resident or contributor should be able to do.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Filipino. Salamat sa tulong!
+        This report is public. Leave out IDs, personal records, and private contact details.
+        For security concerns, follow the [private reporting instructions](https://github.com/Shuashuaa/BetterDasmarinas/blob/main/SECURITY.md).
+  - type: textarea
+    id: goal
+    attributes:
+      label: "What are you trying to do?"
+      description: "Who would this help, and where do they get stuck today?"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "What would make this easier?"
+      description: "Describe a useful result. A rough idea is enough."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Example or alternative"
+      description: "Share an example, a search term residents might use, or a workaround you have tried."
+    validations:
+      required: false
