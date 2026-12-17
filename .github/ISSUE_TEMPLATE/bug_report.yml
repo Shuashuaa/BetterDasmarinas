@@ -1,0 +1,38 @@
+name: Report a bug
+description: Describe something on the site that does not work as expected.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Filipino. Salamat sa tulong!
+        This report is public. Leave out IDs, personal records, and private contact details.
+        For security concerns, follow the [private reporting instructions](https://github.com/Shuashuaa/BetterDasmarinas/blob/main/SECURITY.md).
+  - type: input
+    id: page
+    attributes:
+      label: "Affected page"
+      description: "Share the page name or a public URL without personal details."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "How can we see the problem?"
+      description: "List the steps you took, starting with the page you opened."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Expected and actual results"
+      description: "What should have happened? What happened instead?"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Browser and device"
+      description: "For example, Chrome on Android or Firefox on Windows."
+    validations:
+      required: false

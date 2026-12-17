@@ -1,0 +1,31 @@
+name: Correct local information
+description: Flag an outdated requirement, missing guide, wrong contact, or broken link.
+title: "[Content] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Filipino. Salamat sa tulong!
+        This report is public. Leave out IDs, personal records, and private contact details.
+        For security concerns, follow the [private reporting instructions](https://github.com/Shuashuaa/BetterDasmarinas/blob/main/SECURITY.md).
+  - type: input
+    id: page
+    attributes:
+      label: "Page or service"
+      description: "Give the page name or public URL. For missing content, name the service."
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: "What needs attention?"
+      description: "Quote the current text if possible. Suggest a correction or explain what needs verification."
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "Public source and date checked"
+      description: "For factual updates, include the issuing office, public link, and date you checked it. If you cannot verify the facts, leave this blank so others can help."
+    validations:
+      required: false

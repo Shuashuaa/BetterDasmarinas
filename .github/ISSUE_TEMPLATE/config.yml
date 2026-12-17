@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security concern privately
+    url: https://github.com/Shuashuaa/BetterDasmarinas/blob/main/SECURITY.md
+    about: Read the private reporting instructions before sharing any details.
+  - name: Find a first contribution
+    url: https://github.com/Shuashuaa/BetterDasmarinas/blob/main/ROADMAP.md
+    about: Browse tasks for writers, translators, residents, designers, testers, and developers.

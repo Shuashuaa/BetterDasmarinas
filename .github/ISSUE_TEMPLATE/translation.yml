@@ -1,0 +1,41 @@
+name: Improve a translation
+description: Suggest clearer wording in English or Filipino.
+title: "[Translation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Filipino. Salamat sa tulong!
+        This report is public. Leave out IDs, personal records, and private contact details.
+        For security concerns, follow the [private reporting instructions](https://github.com/Shuashuaa/BetterDasmarinas/blob/main/SECURITY.md).
+  - type: input
+    id: page
+    attributes:
+      label: "Page or component"
+      description: "Where does the text appear? Include a page name or public link."
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: "Language to improve"
+      description: "Choose the language of the proposed text."
+      options:
+        - English
+        - Filipino
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: "Original wording"
+      description: "Quote the current text or describe the missing label."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Suggested wording"
+      description: "Write the replacement. If useful, explain how a local reader would understand it."
+    validations:
+      required: true
